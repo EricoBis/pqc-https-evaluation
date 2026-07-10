@@ -1,0 +1,9 @@
+certs/*.key
+certs/*.csr
+certs/*.srl
+
+# Arquivos temporários
+*.log
+.~lock.*#
+__pycache__/
+*.pyc
